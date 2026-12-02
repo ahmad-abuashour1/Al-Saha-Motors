@@ -46,7 +46,7 @@ router.post("/contact", async (req, res): Promise<void> => {
     const transporter = await getTransporter();
 
     const info = await transporter.sendMail({
-      from: `"AutoDeal Contact Form" <${process.env.SMTP_USER ?? "noreply@autodeal.com"}>`,
+      from: `"Al Saha Motors Contact Form" <${process.env.SMTP_USER ?? "noreply@alsahamotors.com"}>`,
       to: staffEmail,
       replyTo: email,
       subject: subject ? `Contact: ${subject}` : `New contact from ${name}`,

@@ -1,4 +1,4 @@
-# AutoDeal — Car Dealership Platform
+# Al Saha Motors — Car Dealership Platform
 
 A full-stack car dealership web app with a public storefront, admin panel, car inventory management, and email contact form.
 
@@ -61,7 +61,7 @@ _Populate as you build — explicit user instructions worth remembering across s
 ## Pointers
 
 - See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
-# AutoDeal — Car Dealership Platform
+# Al Saha Motors — Car Dealership Platform
 
 A full-stack car dealership web app with a public storefront, admin panel, car inventory management, and email contact form.
 
@@ -124,7 +124,7 @@ _Populate as you build — explicit user instructions worth remembering across s
 ## Pointers
 
 - See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
-# AutoDeal — Car Dealership Platform
+# Al Saha Motors — Car Dealership Platform
 
 A full-stack car dealership web app with a public storefront, admin panel, car inventory management, and email contact form.
 
@@ -187,7 +187,7 @@ _Populate as you build — explicit user instructions worth remembering across s
 ## Pointers
 
 - See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
-# AutoDeal — Car Dealership Platform
+# Al Saha Motors — Car Dealership Platform
 
 A full-stack car dealership web app with a public storefront, admin panel, car inventory management, and email contact form.
 

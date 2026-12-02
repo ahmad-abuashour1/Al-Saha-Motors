@@ -26,7 +26,7 @@ export function Footer() {
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2 font-bold text-2xl tracking-tight text-primary">
               <Car className="h-8 w-8" />
-              <span>Al Saha</span>
+              <span>Al Saha Motors</span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
               {t.footer.description}
@@ -110,7 +110,7 @@ export function Footer() {
 
         <div className="mt-12 pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} معرض الساحة — Al Saha. {t.footer.rights}
+            © {new Date().getFullYear()} معرض الساحة — Al Saha Motors. {t.footer.rights}
           </p>
           <div className="flex gap-4 text-sm text-muted-foreground">
             <span className="cursor-pointer hover:text-primary transition-colors">{t.footer.privacy}</span>

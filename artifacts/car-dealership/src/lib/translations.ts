@@ -36,7 +36,7 @@ export const translations = {
     },
     // Why us
     why: {
-      title: "Why Choose Al Saha?",
+      title: "Why Choose Al Saha Motors?",
       subtitle: "Industry-leading service, unmatched selection, and competitive pricing.",
       quality: { title: "Verified Quality", desc: "Every vehicle passes a rigorous multi-point inspection before hitting our lot." },
       fast: { title: "Fast Delivery", desc: "Streamlined paperwork and logistics to get your fleet moving fast." },
@@ -109,7 +109,7 @@ export const translations = {
     buyUsed: {
       badge: "New Service",
       title: "We Buy Your Used Car",
-      subtitle: "Bring your vehicle to Al Saha showroom in Tabarbour and get the best cash offer the same day — no hassle, no delays.",
+      subtitle: "Bring your vehicle to Al Saha Motors showroom in Tabarbour and get the best cash offer the same day — no hassle, no delays.",
       feature1: { title: "Free Evaluation", desc: "We assess your car with zero obligation." },
       feature2: { title: "Instant Offer", desc: "Receive a price offer the same day." },
       feature3: { title: "Fast Payment", desc: "Cash or instant transfer upon agreement." },

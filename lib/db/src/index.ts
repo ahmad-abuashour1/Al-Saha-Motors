@@ -1,8 +1,20 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { drizzle } from "drizzle-orm/node-postgres";
 import pg from "pg";
 import * as schema from "./schema";
 
 const { Pool } = pg;
+
+/* Load .env from the workspace root when running locally (optional) */
+const envFile = path.resolve(
+  path.dirname(fileURLToPath(import.meta.url)),
+  "../../../.env",
+);
+if (existsSync(envFile)) {
+  process.loadEnvFile(envFile);
+}
 
 if (!process.env.DATABASE_URL) {
   throw new Error(

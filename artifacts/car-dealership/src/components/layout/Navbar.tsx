@@ -38,7 +38,7 @@ export function Navbar() {
             <Car className="h-7 w-7 transition-transform duration-300 group-hover:scale-110" />
             <span className="absolute -inset-1 rounded-full bg-primary/10 scale-0 group-hover:scale-100 transition-transform duration-300" />
           </div>
-          <span className="hidden sm:inline">Al Saha</span>
+          <span className="hidden sm:inline">Al Saha Motors</span>
           <span className="hidden sm:inline text-xs font-normal text-muted-foreground tracking-normal mt-0.5">معرض الساحة</span>
         </Link>
 
